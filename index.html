@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherNow - City Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="weather-container">
+
+        <header class="app-header">
+            <h1>🌤️ WeatherNow</h1>
+            <p>Your daily weather companion</p>
+        </header>
+
+        <section class="search-section">
+            <form class="search-form">
+                <label for="city-search">Search City</label>
+                <input
+                    type="text"
+                    id="city-search"
+                    placeholder="Enter city name..."
+                >
+                <button type="submit">Search</button>
+            </form>
+        </section>
+
+        <section class="current-weather">
+            <h2>Current Weather</h2>
+
+            <div class="weather-info">
+                <div>
+                    <h3>Varanasi, India</h3>
+                    <p class="weather-condition">Sunny</p>
+                    <p>☀️</p>
+                </div>
+
+                <div class="temperature">
+                    <span class="current-temp">32°C</span>
+                </div>
+            </div>
+
+            <div class="weather-details">
+                <p>💨 Wind: 12 km/h</p>
+                <p>💧 Humidity: 45%</p>
+            </div>
+        </section>
+
+        <section class="forecast-section">
+            <h2>7-Day Forecast</h2>
+
+            <div class="forecast-container">
+
+                <div class="forecast-card">
+                    <h3>Mon</h3>
+                    <p>☀️</p>
+                    <p>34°C / 25°C</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Tue</h3>
+                    <p>🌤️</p>
+                    <p>33°C / 24°C</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Wed</h3>
+                    <p>☁️</p>
+                    <p>30°C / 23°C</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Thu</h3>
+                    <p>🌧️</p>
+                    <p>28°C / 22°C</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Fri</h3>
+                    <p>⛅</p>
+                    <p>31°C / 24°C</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Sat</h3>
+                    <p>☀️</p>
+                    <p>35°C / 26°C</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Sun</h3>
+                    <p>🌤️</p>
+                    <p>32°C / 25°C</p>
+                </div>
+
+            </div>
+        </section>
+
+        <footer>
+            <p>WeatherNow © 2026 | Built with HTML & CSS</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
